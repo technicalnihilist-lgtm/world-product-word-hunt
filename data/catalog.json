@@ -1,11 +1,11 @@
 {
  "name": "WORLD PRODUCT WORD HUNT",
  "version": 1,
- "generatedAt": "2026-11-23T04:44:03.669Z",
+ "generatedAt": "2026-11-30T13:45:09.980Z",
  "agent": "refresh-catalog.mjs (Wikipedia + Wikimedia Commons)",
  "stats": {
   "products": 282,
-  "verified": 269,
+  "verified": 275,
   "withImage": 5,
   "categories": {
    "Smartphones": 23,
@@ -134,7 +134,7 @@
    "wiki": {
     "title": "Realme",
     "url": "https://en.wikipedia.org/wiki/Realme",
-    "extract": "realme is a multinational Chinese consumer electronics manufacturer backed by Oppo based in Shenzhen, Guangdong. In 2021, realme was the sixth‑largest smartphone vendor worldwide in terms of shipments in the overall global smartphone market. In 2026, it was reintegrated into Oppo as a sub-brand.",
+    "extract": "Realme is a multinational Chinese consumer electronics manufacturer backed by Oppo based in Shenzhen, Guangdong. In 2021, realme was the sixth‑largest smartphone vendor worldwide in terms of shipments in the overall global smartphone market. In 2026, it was reintegrated into Oppo as a sub-brand.",
     "verified": true
    },
    "image": null,
@@ -260,9 +260,9 @@
    "country": "China",
    "letters": "HUAWEIP60",
    "wiki": {
-    "title": "Huawei Pura",
-    "url": "https://en.wikipedia.org/wiki/Huawei_Pura",
-    "extract": "The Huawei Pura series, formerly known as the P series, is a line of smartphones made by Huawei, serving as company's flagship smartphones, refining and expanding upon technologies introduced in Mate series phablet devices. The Pura series has featured a strong emphasis on camera functionality; and from 2016-2021, and ",
+    "title": "Huawei P50",
+    "url": "https://en.wikipedia.org/wiki/Huawei_P50",
+    "extract": "The Huawei P50 and P50 Pro are HarmonyOS-based high-end smartphones manufactured by Huawei. Unveiled on 21 July 2021, they succeed the Huawei P40 in the P series. In March 2023 Huawei released their successor Huawei P60 Series phones in China, and in May 2023 it released the Huawei P60 Pro in Europe.",
     "verified": true
    },
    "image": null,
@@ -541,9 +541,9 @@
    "country": "United States",
    "letters": "SURFACELAPTOP",
    "wiki": {
-    "title": "Surface Laptop",
-    "url": "https://en.wikipedia.org/wiki/Surface_Laptop",
-    "extract": "The Surface Laptop is a line of laptops marketed by Microsoft, as a sub-brand of their Surface devices.",
+    "title": "Surface Laptop 7th Edition",
+    "url": "https://en.wikipedia.org/wiki/Surface_Laptop_7th_Edition",
+    "extract": "The Surface Laptop 7th Edition is a laptop computer developed by Microsoft. It is the seventh generation of Surface Laptop, and was unveiled alongside the 11th-generation Surface Pro. It is the first Surface Laptop released for Windows on ARM. It is also the first Surface Laptop with a built-in NPU designed for generat",
     "verified": true
    },
    "image": null,
@@ -766,7 +766,7 @@
    "wiki": {
     "title": "Mercedes-Benz W123",
     "url": "https://en.wikipedia.org/wiki/Mercedes-Benz_W123",
-    "extract": "The Mercedes-Benz B-Class is a subcompact executive car manufactured and marketed by Mercedes-Benz since 2005. Based on the A-Class with larger dimensions, the European New Car Assessment Programme classifies it as a small MPV.",
+    "extract": "The Mercedes-Benz W123 is a range of executive cars produced by West German manufacturer Mercedes-Benz from November 1975 to January 1986. The W123 models surpassed their predecessor, the Mercedes-Benz W114, as the most successful Mercedes-Benz, selling 2.7 million units before production ended in the autumn of 1985 fo",
     "verified": true
    },
    "image": null,
@@ -780,9 +780,9 @@
    "country": "Germany",
    "letters": "AUDIA4",
    "wiki": {
-    "title": "Audi A4",
-    "url": "https://en.wikipedia.org/wiki/Audi_A4",
-    "extract": "The Audi A4 is a line of luxury compact executive cars produced from 1994 to 2025 by the German car manufacturer Audi, a subsidiary of the Volkswagen Group. The A4 has been built in five generations and is based on the Volkswagen Group B platform. The first generation A4 succeeded the Audi 80. The automaker's internal ",
+    "title": "Audi Q7",
+    "url": "https://en.wikipedia.org/wiki/Audi_Q7",
+    "extract": "The Audi Q7 is a 2- and 3-row E-segment SUV made by the German manufacturer Audi, unveiled in September 2005 at the Frankfurt Motor Show. Production of the Q7 began in November 2005 at the Volkswagen Bratislava Plant in Bratislava, Slovakia.",
     "verified": true
    },
    "image": null,
@@ -908,9 +908,9 @@
    "country": "Czechia",
    "letters": "SKODAOCTAVIA",
    "wiki": {
-    "title": "Škoda Auto",
-    "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Auto",
-    "extract": "Škoda Auto a.s., often shortened to Škoda, is a Czech automobile manufacturer established in 1896 as the successor to Laurin & Klement and headquartered in Mladá Boleslav, Czech Republic. Škoda Works became state owned in 1948. After the Velvet Revolution, it was gradually privatized starting in 1991, eventually becomi",
+    "title": "Škoda Octavia",
+    "url": "https://en.wikipedia.org/wiki/%C5%A0koda_Octavia",
+    "extract": "The Škoda Octavia is a small family car (C-segment) produced by the Czech car manufacturer Škoda Auto since the end of 1996. It shares its name with an earlier model produced between 1959 and 1971. Four generations of the modern-era Octavia model have been introduced to date, delivered with five-door liftback or five-d",
     "verified": true
    },
    "image": null,
@@ -1253,9 +1253,9 @@
    "country": "United States",
    "letters": "HARLEYDAVIDSON",
    "wiki": {
-    "title": "Harley-Davidson",
-    "url": "https://en.wikipedia.org/wiki/Harley-Davidson",
-    "extract": "Harley-Davidson, Inc. is an American motorcycle manufacturer and lifestyle brand headquartered in Milwaukee, Wisconsin. Founded in 1903, it is one of two major American motorcycle manufacturers to survive the Great Depression along with its historical rival, Indian Motorcycle Company. The company has survived numerous ",
+    "title": "William S. Harley",
+    "url": "https://en.wikipedia.org/wiki/William_S._Harley",
+    "extract": "William Sylvester Harley was an American mechanical engineer and businessman. He was one of the four co-founders of the Harley-Davidson Motor Company.",
     "verified": true
    },
    "image": null,
@@ -1470,9 +1470,9 @@
    "country": "Italy",
    "letters": "RAYBANAVIATOR",
    "wiki": {
-    "title": "Ray-Ban Wayfarer",
-    "url": "https://en.wikipedia.org/wiki/Ray-Ban_Wayfarer",
-    "extract": "Ray-Ban Wayfarer sunglasses and eyeglasses have been manufactured by Ray-Ban since 1952. Made popular in the 1950s and 1960s by music and film icons such as Buddy Holly, Roy Orbison and James Dean, Wayfarers almost became discontinued in the 1970s, before a major resurgence was created in the 1980s through massive prod",
+    "title": "Ray-Ban",
+    "url": "https://en.wikipedia.org/wiki/Ray-Ban",
+    "extract": "Ray-Ban is an American Italian-owned brand of luxury sunglasses and standard glasses created in 1936 by Canadian international company Bausch & Lomb. The brand is most notable for its Wayfarer and Aviator lines of sunglasses. In 1999, Bausch & Lomb sold the brand to Italian eyewear conglomerate Luxottica Group for a re",
     "verified": true
    },
    "image": null,
@@ -1696,10 +1696,11 @@
    "wiki": {
     "title": "Quintana Roo (company)",
     "url": "https://en.wikipedia.org/wiki/Quintana_Roo_(company)",
-    "extract": "",
-    "verified": false
+    "extract": "Quintana Roo (QR) was the first company to create a triathlon-specific wetsuit over 25 years ago, and then a tri-specific bicycle two years later. The company was founded in 1987 by Dan Empfield of Ironman fame and is currently owned by the American Bicycle Group.",
+    "verified": true
    },
-   "image": null
+   "image": null,
+   "subtitle": "Company"
   },
   {
    "id": "mizunowave",
@@ -1772,8 +1773,14 @@
    "category": "Shoes",
    "country": "Germany",
    "letters": "PUMASUEDE",
-   "wiki": null,
-   "image": null
+   "wiki": {
+    "title": "Puma Suede",
+    "url": "https://en.wikipedia.org/wiki/Puma_Suede",
+    "extract": "Puma Suede is a line of shoes produced by Puma, with the first model released in 1968. The shoe is notable for being the first sneakers to use suede which at the time of its release was still considered a luxury material.",
+    "verified": true
+   },
+   "image": null,
+   "subtitle": "Athletic shoe by Puma"
   },
   {
    "id": "reebokclassic",
@@ -1943,9 +1950,9 @@
    "country": "United States",
    "letters": "JBLFLIP6",
    "wiki": {
-    "title": "WWE Judgment Day (2004)",
-    "url": "https://en.wikipedia.org/wiki/WWE_Judgment_Day_(2004)",
-    "extract": "The 2004 Judgment Day was a professional wrestling pay-per-view (PPV) event produced by World Wrestling Entertainment (WWE). It was the sixth Judgment Day and took place on May 16, 2004, at the Staples Center in Los Angeles, California. It was held exclusively for wrestlers from the promotion's SmackDown! brand divisio",
+    "title": "JBL",
+    "url": "https://en.wikipedia.org/wiki/JBL",
+    "extract": "JBL is an American audio equipment manufacturer headquartered in Los Angeles, California. The company was founded in 1946 by James Bullough Lansing, an American audio engineer and loudspeaker designer. JBL serves both the consumer home and professional audio markets. Consumer products include home audio speakers, water",
     "verified": true
    },
    "image": null,
@@ -1958,8 +1965,14 @@
    "category": "Electronics",
    "country": "China",
    "letters": "ANKERPOWERCORE",
-   "wiki": null,
-   "image": null
+   "wiki": {
+    "title": "Anker",
+    "url": "https://en.wikipedia.org/wiki/Anker",
+    "extract": "Anker Innovations Co., Ltd, commonly known as Anker, is a Chinese electronics manufacturer based in Changsha, Hunan, China. The company's products are phone chargers, car chargers, power banks, earbuds, headphones, speakers, data hubs, 3D printers, charging cables, torches (flashlights), screen protectors, portable pow",
+    "verified": true
+   },
+   "image": null,
+   "subtitle": "Chinese electronics brand"
   },
   {
    "id": "lgoled",
@@ -2043,10 +2056,11 @@
    "wiki": {
     "title": "Amazon Fire TV",
     "url": "https://en.wikipedia.org/wiki/Amazon_Fire_TV",
-    "extract": "",
-    "verified": false
+    "extract": "Amazon Fire TV is a line of digital media players and microconsoles developed by Amazon since April 12, 2014. The devices are small network appliances that deliver digital audio and video content streamed via the Internet to a connected high-definition television. They also allow users to access local content and to pl",
+    "verified": true
    },
-   "image": null
+   "image": null,
+   "subtitle": "Line of digital media players and microconsoles by Amazon"
   },
   {
    "id": "chromecast",
@@ -2055,8 +2069,14 @@
    "category": "Electronics",
    "country": "United States",
    "letters": "CHROMECAST",
-   "wiki": null,
-   "image": null
+   "wiki": {
+    "title": "Chromecast",
+    "url": "https://en.wikipedia.org/wiki/Chromecast",
+    "extract": "Chromecast is a line of digital media players that was developed by Google from 2013 to 2024. The devices, designed as small dongles, can play Internet-streamed audio-visual content on a high-definition television or home audio system. The user can control playback with a mobile device or personal computer through mobi",
+    "verified": true
+   },
+   "image": null,
+   "subtitle": "Line of digital media players developed by Google"
   },
   {
    "id": "echodot",
@@ -2146,8 +2166,8 @@
    "country": "United States",
    "letters": "IPADPRO",
    "wiki": {
-    "title": "IPad Pro (3rd generation)",
-    "url": "https://en.wikipedia.org/wiki/IPad_Pro_(3rd_generation)",
+    "title": "IPad Pro (M4)",
+    "url": "https://en.wikipedia.org/wiki/IPad_Pro_(M4)",
     "extract": "The third generation of iPad Pro is a line of tablet computers developed and marketed by Apple Inc. Two models, with a 12.9 inch or 11 inch screen, were both announced on October 30, 2018, and were available to purchase on November 7. This generation of iPad Pro was the first iPad compatible with the new Apple Pencil s",
     "verified": true
    },
@@ -2382,9 +2402,9 @@
    "country": "India",
    "letters": "KAMAAYURVEDA",
    "wiki": {
-    "title": "Kama Sutra",
-    "url": "https://en.wikipedia.org/wiki/Kama_Sutra",
-    "extract": "The Kama Sutra, in English also spelled Kamasutra, is an ancient Sanskrit text on sexuality, eroticism, and emotional fulfillment. Attributed to Vātsyāyana, the Kamasutra is neither exclusively nor predominantly a sex manual on sex positions, but rather a guide on the art of living well, the nature of love, finding par",
+    "title": "Ayurveda",
+    "url": "https://en.wikipedia.org/wiki/Ayurveda",
+    "extract": "Ayurveda is an alternative medicine system with historical roots in the Indian subcontinent. It is heavily practised throughout India and Nepal, where as much as 80% of the population report using Ayurveda. Ayurveda has been adapted for Western consumption, notably by Baba Hari Dass in the 1970s and Maharishi Ayurveda ",
     "verified": true
    },
    "image": null,
@@ -2454,8 +2474,14 @@
    "category": "Food",
    "country": "Switzerland",
    "letters": "MAGGINOODLES",
-   "wiki": null,
-   "image": null
+   "wiki": {
+    "title": "Maggi noodles safety concerns in India",
+    "url": "https://en.wikipedia.org/wiki/Maggi_noodles_safety_concerns_in_India",
+    "extract": "In May 2015, the Food and Drug Administration representatives from Barabanki, a district of Uttar Pradesh, India stated that samples of the product Maggi 2-Minute Noodles had unusually excessive levels of lead. This finding led to multiple market withdrawals and investigations in India and beyond.",
+    "verified": true
+   },
+   "image": null,
+   "subtitle": "2015 food safety controversy"
   },
   {
    "id": "kitkat",
@@ -2843,9 +2869,9 @@
    "country": "United States",
    "letters": "COCACOLA",
    "wiki": {
-    "title": "Coca",
-    "url": "https://en.wikipedia.org/wiki/Coca",
-    "extract": "Coca is any of the four cultivated plants in the family Erythroxylaceae, native to western South America. It is known worldwide for its psychoactive alkaloid, cocaine. The leaves contain cocaine, which acts as a mild stimulant when chewed or consumed as tea; this traditional use involves slower absorption than purified",
+    "title": "List of Coca-Cola slogans",
+    "url": "https://en.wikipedia.org/wiki/List_of_Coca-Cola_slogans",
+    "extract": "The Coca-Cola Company has used various advertising slogans to market Coca-Cola since its inception in 1886. The company uses a combination of international advertising campaigns and national or regional campaigns. Following is a list of some of its slogans.",
     "verified": true
    },
    "image": null,
@@ -3069,7 +3095,7 @@
    "wiki": {
     "title": "Dabur",
     "url": "https://en.wikipedia.org/wiki/Dabur",
-    "extract": "Dabur India Limited is an Indian multinational consumer goods company, founded in Kolkata in 1884 by S. K. Burman and currently headquartered in Ghaziabad. It manufactures Ayurvedic products and fast-moving consumer goods. Dabur derives around 60% of its revenue from the consumer care business, 11% from the food busine",
+    "extract": "Dabur India Limited is an Indian multinational consumer goods company headquartered in Ghaziabad, Delhi NCR. It manufactures Ayurvedic products and fast-moving consumer goods. Dabur derives around 60% of its revenue from the consumer care business, 11% from the food business and remaining from the international busines",
     "verified": true
    },
    "image": null,
@@ -3149,7 +3175,7 @@
    "wiki": {
     "title": "Gatorade",
     "url": "https://en.wikipedia.org/wiki/Gatorade",
-    "extract": "Gatorade is a American brand of sports drinks owned and manufactured by PepsiCo and is distributed in over 80 countries. The beverage was developed in 1965 by a team of researchers at the University of Florida led by Robert Cade. It was originally made for the school's student-athletes, the Gators, to replenish the car",
+    "extract": "Gatorade is an American brand of sports drinks owned and manufactured by PepsiCo and is distributed in over 80 countries. The beverage was developed in 1965 by a team of researchers at the University of Florida led by Robert Cade. It was originally made for the school's student-athletes, the Gators, to replenish the ca",
     "verified": true
    },
    "image": null,
@@ -3317,9 +3343,9 @@
    "country": "United States",
    "letters": "MONOPOLYBOARD",
    "wiki": {
-    "title": "Ms. Monopoly",
-    "url": "https://en.wikipedia.org/wiki/Ms._Monopoly",
-    "extract": "Ms. Monopoly is a version of the Monopoly board game that highlights inventions created or contributed to by women and gives bonuses to female players. It was released by Hasbro in 2019.",
+    "title": "Monopoly (game)",
+    "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+    "extract": "Monopoly is a multiplayer economics-themed board game. In the game, players roll two standard dice to move their token clockwise around the board, buying and trading properties and railroads and developing them with houses and hotels. Players collect rent from their opponents and aim to drive them into bankruptcy. Mone",
     "verified": true
    },
    "image": null,
@@ -4262,7 +4288,7 @@
    "wiki": {
     "title": "Oculus Quest",
     "url": "https://en.wikipedia.org/wiki/Oculus_Quest",
-    "extract": "The first-generation Oculus Quest is a virtual reality headset developed by Oculus, a brand of Facebook, Inc., and released on May 21, 2019. Similar to its predecessor, Oculus Go, it is a standalone device, that can run games and software wirelessly under an Android-based operating system. It supports positional tracki",
+    "extract": "The first-generation Oculus Quest is a virtual reality headset developed by Oculus, a brand of Meta Platforms, and released on May 21, 2019. Similar to its predecessor, Oculus Go, it is a standalone device, that can run games and software wirelessly under an Android-based operating system. It supports positional tracki",
     "verified": true
    },
    "image": null,
