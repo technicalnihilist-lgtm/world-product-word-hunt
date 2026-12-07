@@ -1,12 +1,12 @@
 {
  "name": "WORLD PRODUCT WORD HUNT",
  "version": 1,
- "generatedAt": "2026-11-30T13:45:09.980Z",
+ "generatedAt": "2026-12-07T13:26:07.021Z",
  "agent": "refresh-catalog.mjs (Wikipedia + Wikimedia Commons)",
  "stats": {
   "products": 282,
-  "verified": 275,
-  "withImage": 5,
+  "verified": 279,
+  "withImage": 6,
   "categories": {
    "Smartphones": 23,
    "Laptops": 16,
@@ -228,9 +228,9 @@
    "country": "United Kingdom",
    "letters": "NOTHINGPHONE2",
    "wiki": {
-    "title": "Nothing Phone 2",
-    "url": "https://en.wikipedia.org/wiki/Nothing_Phone_2",
-    "extract": "The Nothing Phone (2) is a smartphone by Nothing. The phone was announced on 11 July 2023.",
+    "title": "Nothing (company)",
+    "url": "https://en.wikipedia.org/wiki/Nothing_(company)",
+    "extract": "Nothing Technology Limited is a British consumer electronics company headquartered in London. It was co-founded in 2020 by Carl Pei, alongside Akis Evangelidis, David Sanmartín García, Steven Gao, and Levi Li, among others. The company develops smartphones, audio products, and related software, positioning itself as a ",
     "verified": true
    },
    "image": null,
@@ -244,9 +244,9 @@
    "country": "Japan",
    "letters": "XPERIA1",
    "wiki": {
-    "title": "Sony Xperia 1 VIII",
-    "url": "https://en.wikipedia.org/wiki/Sony_Xperia_1_VIII",
-    "extract": "The Sony Xperia 1 VIII is a flagship smartphone unveiled by Sony on May 13, 2026. It features a redesigned rear camera design for the first time since the original Xperia 1 (2019), a new, bigger periscope telephoto sensor and lens, and a 6.5-inch LTPO FHD+ HDR BT.2020 OLED screen with a 19.5:9 aspect ratio, powered by ",
+    "title": "Sony Xperia 1",
+    "url": "https://en.wikipedia.org/wiki/Sony_Xperia_1",
+    "extract": "The Sony Xperia 1 is an Android smartphone made by Sony. Part of Sony's flagship Xperia series, the device was announced to the public at a press conference held at the annual 2019 Mobile World Congress event on February 25, 2019. It's the world's first smartphone with an ultrawide 21:9 aspect ratio 4K HDR OLED display",
     "verified": true
    },
    "image": null,
@@ -260,9 +260,9 @@
    "country": "China",
    "letters": "HUAWEIP60",
    "wiki": {
-    "title": "Huawei P50",
-    "url": "https://en.wikipedia.org/wiki/Huawei_P50",
-    "extract": "The Huawei P50 and P50 Pro are HarmonyOS-based high-end smartphones manufactured by Huawei. Unveiled on 21 July 2021, they succeed the Huawei P40 in the P series. In March 2023 Huawei released their successor Huawei P60 Series phones in China, and in May 2023 it released the Huawei P60 Pro in Europe.",
+    "title": "Huawei Pura",
+    "url": "https://en.wikipedia.org/wiki/Huawei_Pura",
+    "extract": "The Huawei Pura series, formerly known as the P series, is a line of smartphones made by Huawei, serving as company's flagship smartphones, refining and expanding upon technologies introduced in Mate series phablet devices. The Pura series has featured a strong emphasis on camera functionality; and from 2016-2021, and ",
     "verified": true
    },
    "image": null,
@@ -942,7 +942,7 @@
    "wiki": {
     "title": "Jeep Wrangler",
     "url": "https://en.wikipedia.org/wiki/Jeep_Wrangler",
-    "extract": "The Jeep Wrangler is a series of compact and mid-size off-road SUVs manufactured by Jeep since 1986, and currently in its fourth generation. The Wrangler JL, the most recent generation, was unveiled in late 2017 and is produced at Jeep's Toledo Complex.",
+    "extract": "The Jeep Wrangler is a series of compact and mid-size off-road SUVs manufactured by Jeep since 1986, as of 2026, it is in its fourth generation. The Wrangler JL, the most recent generation, was unveiled in late 2017 and is produced at Jeep's Toledo Complex.",
     "verified": true
    },
    "image": null,
@@ -1196,8 +1196,8 @@
    "country": "Austria",
    "letters": "KTMDUKE",
    "wiki": {
-    "title": "KTM",
-    "url": "https://en.wikipedia.org/wiki/KTM",
+    "title": "KTM Duke series",
+    "url": "https://en.wikipedia.org/wiki/KTM_Duke_series",
     "extract": "KTM AG is an Austrian motorcycle, bicycle and motorsports brand. It traces its foundation to 1934, as Kronreif & Trunkenpolz Mattighofen. Today, Bajaj Mobility AG operates as the manufacturer of KTM-branded motorcycles, and KTM Fahrrad GmbH operates as the manufacturer of KTM-branded bicycles.",
     "verified": true
    },
@@ -1285,9 +1285,9 @@
    "country": "Japan",
    "letters": "KAWASAKININJA",
    "wiki": {
-    "title": "Kawasaki Ninja 250R",
-    "url": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_250R",
-    "extract": "The Kawasaki Ninja 250R is a motorcycle in the Ninja sport bike series from the Japanese manufacturer Kawasaki originally introduced in 1986. As the marque's entry-level sport bike, the motorcycle has undergone few changes throughout its quarter-century lifetime, having received only three substantial redesigns. In som",
+    "title": "Kawasaki Ninja ZX-6R",
+    "url": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_ZX-6R",
+    "extract": "The Kawasaki Ninja ZX-6R is a 600 cc class motorcycle in the Ninja sport bike series from the Japanese manufacturer Kawasaki.\nIt was introduced in 1995, and has been constantly updated throughout the years in response to new products from Honda, Suzuki, and Yamaha. The ZX series is what was known as the Ninja line of K",
     "verified": true
    },
    "image": null,
@@ -1470,9 +1470,9 @@
    "country": "Italy",
    "letters": "RAYBANAVIATOR",
    "wiki": {
-    "title": "Ray-Ban",
-    "url": "https://en.wikipedia.org/wiki/Ray-Ban",
-    "extract": "Ray-Ban is an American Italian-owned brand of luxury sunglasses and standard glasses created in 1936 by Canadian international company Bausch & Lomb. The brand is most notable for its Wayfarer and Aviator lines of sunglasses. In 1999, Bausch & Lomb sold the brand to Italian eyewear conglomerate Luxottica Group for a re",
+    "title": "Ray-Ban Wayfarer",
+    "url": "https://en.wikipedia.org/wiki/Ray-Ban_Wayfarer",
+    "extract": "Ray-Ban Wayfarer sunglasses and eyeglasses have been manufactured by Ray-Ban since 1952. Made popular in the 1950s and 1960s by music and film icons such as Buddy Holly, Roy Orbison and James Dean, Wayfarers almost became discontinued in the 1970s, before a major resurgence was created in the 1980s through massive prod",
     "verified": true
    },
    "image": null,
@@ -1488,7 +1488,7 @@
    "wiki": {
     "title": "Havaianas",
     "url": "https://en.wikipedia.org/wiki/Havaianas",
-    "extract": "Havaianas is a Brazilian brand of flip-flop sandals created and patented in 1962. The brand was founded by Brazilian manufacturer Alpargatas S.A. Inspired by the hybrid Hawaiian and Japanese zori sandals popularized in Hawaii, there are claims that Havaianas were the first mass-produced flip-flops made out of rubber, b",
+    "extract": "Havaianas is a Brazilian brand of flip-flop sandals created and patented in 1962. The brand was founded by Brazilian manufacturer Alpargatas S.A. Inspired by the hybrid Hawaiian and Japanese zori sandals popularized in Hawaii in the late 1920’s or early 1930’s. The name Havaianas is derived from the feminine form of th",
     "verified": true
    },
    "image": null,
@@ -2168,7 +2168,7 @@
    "wiki": {
     "title": "IPad Pro (M4)",
     "url": "https://en.wikipedia.org/wiki/IPad_Pro_(M4)",
-    "extract": "The third generation of iPad Pro is a line of tablet computers developed and marketed by Apple Inc. Two models, with a 12.9 inch or 11 inch screen, were both announced on October 30, 2018, and were available to purchase on November 7. This generation of iPad Pro was the first iPad compatible with the new Apple Pencil s",
+    "extract": "The seventh-generation iPad Pro is a line of tablet computers developed and marketed by Apple as part of their iPad brand. It was announced on May 7, 2024, during Apple's \"Let Loose\" event.",
     "verified": true
    },
    "image": null,
@@ -2261,7 +2261,12 @@
    "category": "Cosmetics",
    "country": "United States",
    "letters": "FENTYBEAUTY",
-   "wiki": null,
+   "wiki": {
+    "title": "Fenty Beauty",
+    "url": "https://en.wikipedia.org/wiki/Fenty_Beauty",
+    "extract": "",
+    "verified": false
+   },
    "image": null
   },
   {
@@ -2363,10 +2368,11 @@
    "wiki": {
     "title": "Oral-B",
     "url": "https://en.wikipedia.org/wiki/Oral-B",
-    "extract": "",
-    "verified": false
+    "extract": "Oral-B is an American brand of oral hygiene products currently owned by Procter & Gamble. Its products include toothpastes, toothbrushes, electric toothbrushes, and mouthwashes. The brand was launched in 1950 in California by Robert W. Hutson, who was a pioneer of modern toothbrushes. Oral-B has market availability in ",
+    "verified": true
    },
-   "image": null
+   "image": null,
+   "subtitle": "American brand of oral hygiene products"
   },
   {
    "id": "gillettefusion",
@@ -2452,10 +2458,11 @@
    "wiki": {
     "title": "Plum",
     "url": "https://en.wikipedia.org/wiki/Plum",
-    "extract": "",
-    "verified": false
+    "extract": "A plum is a fruit of some species in Prunus subg. Prunus. Dried plums are usually called prunes.",
+    "verified": true
    },
-   "image": null
+   "image": null,
+   "subtitle": "Edible fruit"
   },
   {
    "id": "sugarlipstick",
@@ -2464,7 +2471,12 @@
    "category": "Beauty",
    "country": "India",
    "letters": "SUGARLIPSTICK",
-   "wiki": null,
+   "wiki": {
+    "title": "List of Sugar Sugar Rune episodes",
+    "url": "https://en.wikipedia.org/wiki/List_of_Sugar_Sugar_Rune_episodes",
+    "extract": "Sugar Sugar Rune is a 2005 Japanese anime television series based on Moyoco Anno's award-winning manga series of the same name. The animated series was produced by Studio Pierrot under the direction of Matsushita Yukihiro and consists of fifty-one episodes. Scripts were composed by Reiko Yoshida while the musical score",
+    "verified": true
+   },
    "image": null
   },
   {
@@ -2640,7 +2652,16 @@
     "extract": "Parle-G is a brand of biscuits manufactured by Parle Products in India. A 2011 Nielsen survey reported that it is the best-selling brand of biscuits in the world.",
     "verified": true
    },
-   "image": null,
+   "image": {
+    "local": "assets/img/parleg.jpg",
+    "source": "Wikimedia Commons",
+    "file": "Parle G logo.jpg",
+    "licence": "Public domain",
+    "licenceUrl": "",
+    "author": "Parle G",
+    "page": "https://commons.wikimedia.org/wiki/File:Parle_G_logo.jpg",
+    "bytes": 21856
+   },
    "subtitle": "Brand of Indian biscuits manufactured by Parle Products"
   },
   {
@@ -2650,8 +2671,14 @@
    "category": "Food",
    "country": "India",
    "letters": "BOURBONBISCUIT",
-   "wiki": null,
-   "image": null
+   "wiki": {
+    "title": "Britannia Industries",
+    "url": "https://en.wikipedia.org/wiki/Britannia_Industries",
+    "extract": "Britannia Industries Limited is an Indian multinational food products company, which sells biscuits, breads and dairy products. Founded in 1892, it is one of India's oldest existing companies and currently part of the Wadia Group headed by Nusli Wadia. As of 2023, about 80% of its revenues came from biscuit products.",
+    "verified": true
+   },
+   "image": null,
+   "subtitle": "Indian food and beverage company"
   },
   {
    "id": "amulbutter",
@@ -2967,7 +2994,7 @@
    "wiki": {
     "title": "Mountain Dew",
     "url": "https://en.wikipedia.org/wiki/Mountain_Dew",
-    "extract": "Mountain Dew, stylized as Mtn Dew in some countries and colloquially known as Dew in some areas, is a soft drink brand owned by PepsiCo. The original formula was invented in 1940 by Tennessee beverage bottlers Barney and Ally Hartman. A revised formula was created by Bill Bridgforth in 1958. The rights to this formula ",
+    "extract": "Mountain Dew, stylized as Mtn Dew in some countries and colloquially known as Dew in some areas, is a soft drink brand owned by PepsiCo. The original formula was invented in 1940 by Tennessee beverage bottlers Barney and Ally Hartman. A revised formula was created by Bill Bridgforth of the Tri-City Beverage Corporation",
     "verified": true
    },
    "image": null,
@@ -3143,7 +3170,7 @@
    "wiki": {
     "title": "Sting Energy",
     "url": "https://en.wikipedia.org/wiki/Sting_Energy",
-    "extract": "Sting Energy is a carbonated energy drink produced by Rockstar Inc.. It was first announced in the Vietnamese market in 2002. \nThe drink is sold primarily in Southeast Asia and parts of Africa, and is available in several flavors including Gold Rush, Power Pacq, Berry Blast (Strawberry), and Blue Thunder.",
+    "extract": "Sting Energy is a carbonated energy drink produced by Rockstar Inc.. It was first announced in the Vietnamese market in 2002. \nThe drink is sold primarily in South & Southeast Asia and parts of Africa, and is available in several flavors including Gold Rush, Power Pacq, Berry Blast (Strawberry), and Blue Thunder.",
     "verified": true
    },
    "image": null,
@@ -3343,9 +3370,9 @@
    "country": "United States",
    "letters": "MONOPOLYBOARD",
    "wiki": {
-    "title": "Monopoly (game)",
-    "url": "https://en.wikipedia.org/wiki/Monopoly_(game)",
-    "extract": "Monopoly is a multiplayer economics-themed board game. In the game, players roll two standard dice to move their token clockwise around the board, buying and trading properties and railroads and developing them with houses and hotels. Players collect rent from their opponents and aim to drive them into bankruptcy. Mone",
+    "title": "Monopoly Go!",
+    "url": "https://en.wikipedia.org/wiki/Monopoly_Go!",
+    "extract": "Monopoly Go! is a 2023 mobile board game developed and published by Scopely. It was released for Android and iOS devices on April 11, 2023. It is based on the board game by Hasbro. With over 150 million downloads, the mobile game has generated $5 billion in revenue since its launch in April 2023.",
     "verified": true
    },
    "image": null,
@@ -4461,9 +4488,9 @@
    "country": "Japan",
    "letters": "ELDENRING",
    "wiki": {
-    "title": "Elden Ring (film)",
-    "url": "https://en.wikipedia.org/wiki/Elden_Ring_(film)",
-    "extract": "Elden Ring is an upcoming epic dark fantasy action film written and directed by Alex Garland, and based on the 2022 video game Elden Ring developed by FromSoftware. It stars Kit Connor, Cailee Spaeny, Ben Whishaw, Nick Offerman, Tom Burke, Havana Rose Liu, Sonoya Mizuno, Emma Laird, Peter Serafinowicz, and Jonathan Pry",
+    "title": "Elden Ring",
+    "url": "https://en.wikipedia.org/wiki/Elden_Ring",
+    "extract": "Elden Ring is a 2022 action role-playing game developed by FromSoftware and published by Bandai Namco Entertainment. It was directed by Hidetaka Miyazaki and Yui Tanimura, with worldbuilding by the fantasy writer George R. R. Martin. It was released for PlayStation 4, PlayStation 5, Windows, Xbox One, and Xbox Series X",
     "verified": true
    },
    "image": null,

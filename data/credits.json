@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T13:45:09.980Z",
+ "generatedAt": "2026-12-07T13:26:07.021Z",
  "text": "Product names verified against Wikipedia. Images from Wikimedia Commons, used under the licence stated for each file.",
  "images": [
   {
@@ -51,6 +51,16 @@
    "author": "Trademark holder Unilever",
    "page": "https://commons.wikimedia.org/wiki/File:Dove_logo.png",
    "local": "assets/img/doveshampoo.jpg"
+  },
+  {
+   "id": "parleg",
+   "product": "Parle G",
+   "file": "Parle G logo.jpg",
+   "licence": "Public domain",
+   "licenceUrl": "",
+   "author": "Parle G",
+   "page": "https://commons.wikimedia.org/wiki/File:Parle_G_logo.jpg",
+   "local": "assets/img/parleg.jpg"
   }
  ]
 }
